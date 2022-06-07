@@ -1,5 +1,5 @@
 # Omnipetal Documentation
+**_This is where you will find documentation on how to use or configure Omnipetal and Omnipetal Daemon!_**
 
-### This is where you will find documentation on how to use or configure Omnipetal and Omnipetal Daemon!
-
-if you have any questions just join our [Discord Server](https://discord.gg/tt5rmneEN6) and ask in General Support!
+## Getting Started
+The getting started guide is located [here](https://github.com/juaneth/Omnipetal/wiki/Getting-Started).
