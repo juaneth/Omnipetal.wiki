@@ -1,4 +1,4 @@
-# Omnipetal Documentation
+# Omnipetal Client Documentation
 **_This is where you will find documentation on how to use or configure the Omnipetal Client, the documentation for Omnipetal Daemon is [here](https://github.com/juaneth/Omnipetal-Daemon/wiki)_**
 
 ## Getting Started
