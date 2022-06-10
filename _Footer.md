@@ -1,1 +1,0 @@
-## For support on themes, join our [Discord Server](https://discord.gg/tt5rmneEN6)
