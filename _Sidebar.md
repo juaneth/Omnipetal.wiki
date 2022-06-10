@@ -1,4 +1,4 @@
-Developer Documentation
+_**Developer Documentation**_
 
 
 [Getting Started](https://github.com/juaneth/Omnipetal/#getting-started)
