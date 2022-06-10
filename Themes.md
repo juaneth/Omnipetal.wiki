@@ -41,7 +41,7 @@ After adding the theme then go over to `./src/settings.html` and locate the them
 
 Whole div:
 ```
-<div class="bg-panel w-96 rounded-lg text-middle m-4 mt-0 px-5 pb-3 pt-0">
+    <div class="bg-panel w-96 rounded-lg text-middle m-4 mt-0 px-5 pb-3 pt-0">
             <form>
                 <h1 class="text-textPrimary m-3 mt-5 text-lg">Theme</h1>
                 <div class="grid grid-cols-1 gap-4 m-5 mb-0">
@@ -60,7 +60,7 @@ Whole div:
 
 Select:
 ```
-<select id="theme" class="transition-all drop-shadow-xl text-center bg-background border border-borderGray text-textPrimary text-sm rounded-lg block w-full p-2.5 focus:ring-borderPrimary focus:border-borderPrimary ">
+    <select id="theme" class="transition-all drop-shadow-xl text-center bg-background border border-borderGray text-textPrimary text-sm rounded-lg block w-full p-2.5 focus:ring-borderPrimary focus:border-borderPrimary ">
                             <option value="default">Default</option>
                             <option value="light">Light</option>
                             <option value="midnight">Midnight</option>
