@@ -67,3 +67,5 @@ Select:
                         </select>
 ```
 Then in this select add a new option with a name and the value set as the data-theme name you set earlier in `./src/index.css` then test by running `npm run dev` and checking out your new theme!
+
+### Then to add the theme to our next release, make a pull request with the title as `Theme:[theme name]` and we will test it and be added to our next release!
